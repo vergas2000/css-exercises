@@ -1,1 +1,20 @@
-/* Add CSS Styling */
+#number-2 {
+color: blue;
+font-size: 36px;
+}
+
+#number-4 {
+background-color: #99FF99;
+font-size: 24px;
+font-weight: bold;
+}
+
+.klasa,
+.klasa2 {
+    background-color: #FF7F7F ;
+    font-family: "Verdana", "DejaVu Sans", sans-serif;
+}
+
+.klasa2{
+    font-size: 24px;
+}
